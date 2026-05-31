@@ -79,14 +79,14 @@ Al arrancar verás algo como:
 ──────────────────────────────────────────────────
   NAS Server  —  Xiaomi / Mijia
 ──────────────────────────────────────────────────
-  IP local : 192.168.18.5
+  IP local : 192.168.1.10
 
   [SMB]  auto-descubrimiento desde la app
-    Ruta    :  \\192.168.18.5\NAS
+    Ruta    :  \\192.168.1.10\NAS
     Puerto  :  445  (requiere sudo)
 
   [FTP]  backup / configuracion manual
-    Servidor:  192.168.18.5:2121
+    Servidor:  192.168.1.10:2121
     Usuario :  camera
     Clave   :  xiaomi123
 
@@ -100,7 +100,7 @@ Al arrancar verás algo como:
 ## Conexión desde Windows 11
 
 1. Abre el Explorador de archivos.
-2. En la barra de dirección escribe: `\\192.168.18.5\NAS`
+2. En la barra de dirección escribe: `\\192.168.1.10\NAS`
 3. Introduce las credenciales: usuario `camera`, contraseña según `.env`.
 4. Los vídeos aparecen en: `xiaomi_camera_videos\<MAC-cámara>\<YYYYMMDDHH>\`
 
