@@ -1,0 +1,34 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Variables de entorno con credenciales
+.env
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Datos almacenados por la app (vídeos, capturas)
+data/
+*.pcapng
+*.pcap
+
+# Logs
+*.log
+/tmp/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverridingEntries
+
+# Configuración de Samba nativa (no usada por la app)
+smb.conf
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
