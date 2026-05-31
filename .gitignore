@@ -32,3 +32,6 @@ smb.conf
 .vscode/
 *.swp
 *.swo
+
+# Claude Code — overrides personales (settings.json del proyecto sí puede commitearse)
+.claude/settings.local.json
